@@ -1,0 +1,39 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "mooncake.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "Loop",
+    "Swap",
+    "Packets",
+    "Entities",
+    "Blocks",
+    "ChunkCache",
+    "ChunkData",
+    "SectionData",
+    "Lighting",
+    "LightEngine",
+    "LevelTick",
+    "BlockTick",
+    "ClientTick",
+    "Particles",
+    "GameMode",
+    "Network",
+    "TaskLoop",
+    "Terrain",
+    "Embeddium",
+    "UnloadCache",
+    "UnloadWorld",
+    "UnloadPackets",
+    "GameRender",
+    "WorldRender",
+    "ParticlesRender",
+    "SkySources",
+    "Buffers",
+    "Release"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

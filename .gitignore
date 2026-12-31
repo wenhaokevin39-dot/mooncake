@@ -1,0 +1,12 @@
+build/
+logs/
+reports/
+backup-*/
+local.paths.ps1
+*.jar
+*.bak
+*.class
+*.jfr
+*.log
+.DS_Store
+Thumbs.db

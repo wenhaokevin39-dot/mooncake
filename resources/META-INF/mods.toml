@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/wenhaokevin39-dot/mooncake/issues"
+
+[[mods]]
+modId="mooncake"
+version="0.4.0"
+displayName="月饼"
+authors="Wenhao_Kevin39"
+credits="Shanhaiyu Optimization Project"
+displayURL="https://github.com/wenhaokevin39-dot/mooncake"
+logoFile="icon.png"
+logoBlur=false
+displayTest="IGNORE_ALL_VERSION"
+description='''零入侵客户端帧时间与阶段性能采样工具。支持本地记录 FPS、P99、1% Low、GC 与各阶段耗时，无需服务端安装且无网络上传。使用 /mooncake start 60 开始测试，使用 /mooncake diag 一键导出脱敏环境与最近 300 帧诊断报告。'''
+
+[[dependencies.mooncake]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="CLIENT"
+
+[modproperties.mooncake]
+catalogueImageIcon="icon.png"

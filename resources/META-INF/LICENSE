@@ -1,0 +1,120 @@
+Mooncake (月饼) License
+All Rights Reserved with Limited Exceptions
+
+Copyright (c) 2026 Wenhao_Kevin39. All Rights Reserved.
+
+This software, including its source code, compiled binaries, algorithms,
+architectural design, documentation, and bundled assets (collectively,
+the "Project"), is proprietary and protected by copyright law.
+
+All rights are reserved by the copyright holder, except as expressly
+permitted by the four limited exceptions set forth below.
+
+------------------------------------------------------------------------------
+1. Personal Study & Private Modification
+------------------------------------------------------------------------------
+You may view, study, and privately modify the Project locally solely for
+personal, non-commercial learning or personal use.
+
+However, you may NOT publicly release, distribute, upload, share, publish,
+or otherwise make available any modified build, patch, fork, derivative
+source code, or derivative mod derived from this Project on any platform
+or to any third party.
+
+------------------------------------------------------------------------------
+2. Strict Anti-Competition Clause
+------------------------------------------------------------------------------
+No individual, group, organization, or project — including free or
+open-source projects — may reference, borrow, copy, decompile, reverse
+engineer, disassemble, adapt, or base any work upon this Project's core
+source code, algorithms, or architectural design to develop, maintain,
+or distribute any competing Minecraft optimization, performance diagnostic,
+profiling, or frame-time sampling mod.
+
+------------------------------------------------------------------------------
+3. Player Ecosystem Whitelist
+------------------------------------------------------------------------------
+Subject to compliance with Section 4 (Absolute Red Lines & Attribution),
+the following ecosystem uses of the official, unmodified release binary
+are expressly permitted:
+
+  (a) Modpacks: Including the official, unmodified Project binary in
+      modpacks, including distribution through official platforms such as
+      CurseForge and Modrinth and participation in their standard creator
+      revenue-sharing or reward programs.
+  (b) Content Creation: Creating, publishing, streaming, and monetizing
+      videos, livestreams, showcases, reviews, and tutorials featuring
+      the Project.
+  (c) Servers: Non-profit servers and servers operating sponsorship or
+      donation programs may recommend or require players to install the
+      official, unmodified Project binary.
+
+------------------------------------------------------------------------------
+4. Absolute Red Lines & Attribution
+------------------------------------------------------------------------------
+The following actions are strictly prohibited without prior express
+written authorization from the copyright holder:
+
+  (a) Reselling the Project or charging directly for access to it.
+  (b) Bundling, embedding, or shipping the Project inside any paid
+      modpack, paid client, paid launcher, or other commercial product.
+  (c) Unauthorized third-party re-uploading, mirroring, repackaging, or
+      redistribution outside official distribution channels.
+
+Whenever the Project is used, included, recommended, or featured under any
+permitted exception in Section 3, you must retain clear attribution to the
+original author ("Wenhao_Kevin39") and provide a link to the official
+release page.
+
+------------------------------------------------------------------------------
+Disclaimer of Warranty
+------------------------------------------------------------------------------
+THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE COPYRIGHT HOLDER OR AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+FROM, OUT OF, OR IN CONNECTION WITH THE PROJECT OR THE USE OR OTHER
+DEALINGS IN THE PROJECT.
+
+------------------------------------------------------------------------------
+Authoritative Language
+------------------------------------------------------------------------------
+The English text above is the authoritative and legally controlling
+version of this license. The Chinese summary below is provided solely for
+convenience. In the event of any discrepancy or conflict between the two
+versions, the English text shall prevail.
+
+==============================================================================
+中文简明摘要（仅供参考，英文正文具有权威法律效力）
+==============================================================================
+
+版权所有 (c) 2026 Wenhao_Kevin39。保留所有权利（All Rights Reserved）。
+除以下四条明确例外外，未经版权持有人事先书面许可，不得复制、修改、
+传播、分发或以任何形式使用本项目。
+
+1. 个人学习与本地自用修改
+   允许个人非商业学习及本地自用修改；但严禁将任何修改后的产物、补丁、
+   分支或衍生代码公开发布、二次分发或作为衍生 Mod 上架任何平台。
+
+2. 严格反竞品条款
+   严禁任何个人、团体、组织或项目（含免费开源项目）借鉴、复制、反编译、
+   逆向工程或基于本项目核心源码、算法与架构设计开发、维护或分发同类
+   竞争的 Minecraft 优化、性能诊断或帧时间采样 Mod。
+
+3. 正常玩家生态白名单
+   在遵守第 4 条的前提下，允许以下场景使用官方未修改本体：
+   - 整合包纳入官方未修改本体（支持 CurseForge / Modrinth 官方分发与
+     平台创作者分成）；
+   - 视频、直播、评测与教程内容创作及正常变现；
+   - 公益服务器及含赞助/捐赠机制的服务器推荐或要求玩家安装官方未修改
+     本体。
+
+4. 绝对红线与署名要求
+   严禁倒卖、打包进付费整合包 / 付费客户端 / 收费启动器，以及未经授权
+   的第三方搬运与再分发。在允许范围内使用时，必须保留原作者署名
+   （Wenhao_Kevin39）并附上官方发布页链接。
+
+免责声明：本项目按“原样（AS IS）”提供，不附带任何明示或默示担保。
+效力说明：本协议以英文正文为准，中文部分仅为简明摘要；如有歧义或冲突，
+以英文正文效力为准。
